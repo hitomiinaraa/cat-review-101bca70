@@ -1,3 +1,4 @@
+// A quiet second look, keeping the voice sharp and the wording spare.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
